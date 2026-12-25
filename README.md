@@ -1,4 +1,4 @@
-# Python Projects | Automation & Data Processing
+# Python Automation Projects | Automation & Data Processing
 
 Welcome to my Python Projects Repository!
 
